@@ -4,6 +4,8 @@ signal died
 
 var speed = randf_range(2.0, 4.0)
 var health = 3
+var max_health: float = 100.0
+var damage: float = 20.0
 
 @onready var bat_model = %bat_model
 @onready var timer = %Timer
@@ -45,3 +47,7 @@ func take_damage():
 func _on_timer_timeout():
 	queue_free()
 	died.emit()
+	
+	func _ready() -> void:
+	max_health = max_health * GameManager.get_enemy_health_modifier()
+	damage = damage * GameManager.get_enemy_damage_modifier()

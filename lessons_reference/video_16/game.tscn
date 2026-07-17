@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://xtl5acmpaa04" path="res://lessons_reference/video_16/mob/spawner_3d.tscn" id="5_7vlo8"]
 [ext_resource type="PackedScene" uid="uid://dfwbq2vombjvr" path="res://lessons_reference/video_16/mob/mob.tscn" id="5_787o4"]
 [ext_resource type="Material" uid="uid://cp4gi8r3s3twb" path="res://lessons_reference/video_16/level/platforms.tres" id="5_l41we"]
+[ext_resource type="Script" uid="uid://bpt742s0d5s0g" path="res://lessons_reference/video_16/pause_menu.gd" id="7_vsr84"]
 
 [sub_resource type="Environment" id="Environment_pev5d"]
 background_mode = 1
@@ -127,6 +128,35 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, -5, 8)
 use_collision = true
 size = Vector3(7, 11, 12)
 material = ExtResource("5_l41we")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1818112376]
+
+[node name="PauseMenu" type="Control" parent="CanvasLayer" unique_id=679098830]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(48.03956, 27.176605)
+script = ExtResource("7_vsr84")
+
+[node name="ResumeButton" type="Button" parent="CanvasLayer/PauseMenu" unique_id=1675449844]
+layout_mode = 0
+offset_left = 15.362339
+offset_top = 16.337582
+offset_right = 139.36234
+offset_bottom = 47.337585
+scale = Vector2(0.07413504, 0.09837339)
+text = "Resume Game"
+
+[node name="QuitButton" type="Button" parent="CanvasLayer/PauseMenu" unique_id=1801197048]
+layout_mode = 0
+offset_left = 15.195809
+offset_top = 20.385181
+offset_right = 135.32558
+offset_bottom = 51.38518
+scale = Vector2(0.07762977, 0.08899142)
+text = "Quit to Menu"
 
 [connection signal="body_entered" from="KillPlane" to="." method="_on_kill_plane_body_entered"]
 [connection signal="mob_spawned" from="MobSpawner3D" to="." method="_on_mob_spawner_3d_mob_spawned"]

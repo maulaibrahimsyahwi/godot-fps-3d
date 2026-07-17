@@ -19,6 +19,11 @@ config/icon="res://icon.png"
 
 buses/default_bus_layout=""
 
+[autoload]
+
+Global="*uid://bdgr0asyt0tvh"
+MainMenu="*uid://c4q5eyjc3j01f"
+
 [display]
 
 window/size/viewport_width=1920

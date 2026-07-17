@@ -1,0 +1,7 @@
+res://ui/pause_menu.tscn
+res://Global.gd
+res://MainMenu.tscn
+res://main_menu.gd
+res://lessons_reference/video_16/game.tscn
+res://lessons_reference/video_16/pause_menu.gd
+res://lessons_reference/video_16/mob/spawner_3d.gd

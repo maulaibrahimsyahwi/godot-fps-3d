@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://c4q5eyjc3j01f"]
+
+[ext_resource type="Script" uid="uid://cks3fotiu3fqf" path="res://main_menu.gd" id="1_i26rj"]
+
+[node name="MainMenu" type="Control" unique_id=1055883854]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 8.0
+offset_right = 5.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_i26rj")
+
+[node name="StartButton" type="Button" parent="." unique_id=1823249482]
+layout_mode = 0
+offset_left = 893.0
+offset_top = 509.0
+offset_right = 989.0
+offset_bottom = 540.0
+text = "Start Game"
+
+[node name="DifficultyOption" type="OptionButton" parent="." unique_id=8558003]
+layout_mode = 0
+offset_right = 32.0
+offset_bottom = 20.0

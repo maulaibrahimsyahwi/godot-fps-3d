@@ -1,7 +1,8 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1784217977
+::res://::1784273317
 default_bus_layout.tres::AudioBusLayout::6564268947468103023::1771685366::0::1::::<><><>0<>0<><>::
 export_presets.cfg::TextFile::-1::1771685366::0::1::::<><><>0<>0<><>::
+game_manager.gd::GDScript::2963422123390151502::1784219229::0::1::::<>Node<><>0<>0<><>::
 icon.png::CompressedTexture2D::7281554251943132898::1771685366::1784211956::1::::<><><>0<>0<>8c15e11ea8ada77581e7f32efe56ddf2<>res://.godot/imported/icon.png-487276ed1e3a0c39cad0279d744ee560.ctex::
 ::res://addons/::1771685366
 ::res://addons/colorpicker_presets/::1771685366
@@ -23,14 +24,14 @@ player.gd::GDScript::7934636442772778966::1771685366::0::1::::<>CharacterBody3D<
 player.tscn::PackedScene::9186836937007213028::1771685366::0::1::::<><><>0<>0<><>::uid://dlbukkhb0r7gs::::res://lessons_reference/video_7/player/player.gd<>uid://b6nrg32r2wq86::::res://lessons_reference/video_16/player/simple_gun/blue_gun.tscn
 ::res://lessons_reference/video_7/player/projectile/::1771685366
 projectile.tscn::PackedScene::2217447229611533483::1771685366::0::1::::<><><>0<>0<><>::uid://cexmab3mm00h4::::res://player/projectile/projectile_model.glb<>uid://co5jxefsyvjbo::::res://player/projectile/projectile.gdshader
-::res://lessons_reference/video_16/::1784217792
+::res://lessons_reference/video_16/::1784219228
 game.gd::GDScript::3219434894789878175::1784217724::0::1::::<>Node3D<><>0<>0<><>::
-game.tscn::PackedScene::3473580023937620815::1784217792::0::1::::<><><>0<>0<><>::uid://d3kp34dihjeyd::::res://lessons_reference/video_16/player/player.tscn<>uid://bl4rvfo6g3wbf::::res://lessons_reference/video_16/game.gd<>uid://spdpie6nlr1q::::res://lessons_reference/video_16/level/bridges.tres<>uid://xtl5acmpaa04::::res://lessons_reference/video_16/mob/spawner_3d.tscn<>uid://dfwbq2vombjvr::::res://lessons_reference/video_16/mob/mob.tscn<>uid://cp4gi8r3s3twb::::res://lessons_reference/video_16/level/platforms.tres
+game.tscn::PackedScene::3473580023937620815::1784219228::0::1::::<><><>0<>0<><>::uid://d3kp34dihjeyd::::res://lessons_reference/video_16/player/player.tscn<>uid://bl4rvfo6g3wbf::::res://lessons_reference/video_16/game.gd<>uid://spdpie6nlr1q::::res://lessons_reference/video_16/level/bridges.tres<>uid://xtl5acmpaa04::::res://lessons_reference/video_16/mob/spawner_3d.tscn<>uid://dfwbq2vombjvr::::res://lessons_reference/video_16/mob/mob.tscn<>uid://cp4gi8r3s3twb::::res://lessons_reference/video_16/level/platforms.tres
 ::res://lessons_reference/video_16/level/::1771685366
 bridges.tres::StandardMaterial3D::1294574217474694608::1771685366::0::1::::<><><>0<>0<><>::uid://ismvrp3hwx22::::res://level/checkboard.png
 platforms.tres::StandardMaterial3D::5885921325961858297::1771685366::0::1::::<><><>0<>0<><>::uid://ismvrp3hwx22::::res://level/checkboard.png
-::res://lessons_reference/video_16/mob/::1771685366
-mob.gd::GDScript::3918756087012117682::1771685366::0::1::::<>RigidBody3D<><>0<>0<><>::
+::res://lessons_reference/video_16/mob/::1784219496
+mob.gd::GDScript::3918756087012117682::1784219496::0::1::::<>RigidBody3D<><>0<>0<><>::
 mob.tscn::PackedScene::7555713320777553991::1771685366::0::1::::<><><>0<>0<><>::uid://bv3jltj3o05ny::::res://lessons_reference/video_16/mob/mob.gd<>uid://12e7gwo50sef::::res://lessons_reference/video_16/mob/bat/bat_model.tscn<>uid://bec5opkuf77c7::::res://mob/mob_take_damage.wav<>uid://ha0bp3cygkq1::::res://mob/mob_ko.wav
 spawner_3d.gd::GDScript::3453044534646672347::1771685366::0::1::::<>Node3D<><>0<>0<><>::
 spawner_3d.tscn::PackedScene::1654288045394338399::1771685366::0::1::::<><><>0<>0<><>::uid://bpgxeyw3xlpvn::::res://lessons_reference/video_16/mob/spawner_3d.gd<>uid://c2oal6rrmeo67::::res://lessons_reference/video_16/mob/spawner/spawner_skin.tscn
@@ -87,3 +88,8 @@ projectile_model.glb::PackedScene::5101806130535050743::1771685366::1784211963::
 gun_model.glb::PackedScene::8416948660502773102::1771685366::1784211963::1::::<><><>0<>0<>5d39b8c050b7c7523ea9ffb343d0f99e<>res://.godot/imported/gun_model.glb-1353dadf5f32e414e4a769d740e7949e.scn::uid://cmf6nrgtsf61v::::res://player/simple_gun/gun_model_gun_palette.png
 gun_model_gun_palette.png::CompressedTexture2D::5627335724962752941::1771685366::1784211956::1::::<><><>0<>0<>29a847b92104af8c754bdd683f3e1b49<>res://.godot/imported/gun_model_gun_palette.png-5e9639c5a5afbe289b00847128bc0590.s3tc.ctex::
 simple_gun_gun_palette.png::CompressedTexture2D::6903093286492708675::1771685366::1784211956::1::::<><><>0<>0<>aba1774418ea501d11a00f5b1776692c<>res://.godot/imported/simple_gun_gun_palette.png-9f1ece1a39a41c24787881bd26d0b826.ctex::
+::res://ui/::1784219495
+main_menu.gd::GDScript::7604340955172039160::1784219383::0::1::::<>Control<><>0<>0<><>::
+main_menu.tscn::PackedScene::3419176623953156758::1784219292::0::1::::<><><>0<>0<><>::
+pause_menu.gd::GDScript::140246838703093328::1784219394::0::1::::<>Control<><>0<>0<><>::
+pause_menu.tscn::PackedScene::7841671279849729975::1784219495::0::1::::<><><>0<>0<><>::
