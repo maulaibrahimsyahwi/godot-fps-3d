@@ -17,13 +17,15 @@ script = ExtResource("1_i26rj")
 
 [node name="StartButton" type="Button" parent="." unique_id=1823249482]
 layout_mode = 0
-offset_left = 893.0
-offset_top = 509.0
-offset_right = 989.0
-offset_bottom = 540.0
+offset_left = 815.0
+offset_top = 486.0
+offset_right = 1014.0
+offset_bottom = 544.0
 text = "Start Game"
 
 [node name="DifficultyOption" type="OptionButton" parent="." unique_id=8558003]
 layout_mode = 0
-offset_right = 32.0
-offset_bottom = 20.0
+offset_left = 22.0
+offset_top = 41.0
+offset_right = 355.0
+offset_bottom = 85.0

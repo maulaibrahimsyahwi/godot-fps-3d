@@ -15,7 +15,7 @@ func _ready():
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 func _on_start_pressed():
-	get_tree().change_scene_to_file("res://game.tscn")
+	get_tree().change_scene_to_file("res://lessons_reference/video_16/game.tscn")
 
 func _on_difficulty_selected(index: int):
 	Global.current_difficulty = index

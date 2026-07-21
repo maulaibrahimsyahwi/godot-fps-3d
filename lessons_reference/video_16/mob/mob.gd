@@ -48,6 +48,7 @@ func _on_timer_timeout():
 	queue_free()
 	died.emit()
 	
-	func _ready() -> void:
-	max_health = max_health * GameManager.get_enemy_health_modifier()
-	damage = damage * GameManager.get_enemy_damage_modifier()
+func _ready() -> void:
+	var settings = Global.difficulty_settings[Global.current_difficulty]
+	max_health = settings["mob_health"]
+	damage = damage * settings["damage_multiplier"]
